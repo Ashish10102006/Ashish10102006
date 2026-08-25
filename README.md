@@ -436,11 +436,11 @@ Open To:
 # Connect
 
 <p align="center">
-  <a href="https://github.com/Ashish10102006">
-    <img src="https://img.shields.io/badge/GitHub-Ashish10102006-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/ashishpanda2028">
+    <img src="https://img.shields.io/badge/LinkedIn-Ashish%20Panda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Ashish10102006">
-    <img src="https://img.shields.io/badge/Portfolio-GitHub%20Profile-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Ashish10102006-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
