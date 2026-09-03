@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,27&height=190&section=header&text=ASHISH%20PANDA&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+  <img src="./assets/github-banner.png" width="100%" alt="Ashish Panda - Security Analyst">
 </p>
+
+<!-- Typing animation/badges / rest of your README below -->
 
 <p align="center">
   <a href="https://git.io/typing-svg">
