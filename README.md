@@ -5,6 +5,14 @@
 </p>
 
 <p align="center">
+  <strong>Cybersecurity & Networking</strong>
+  <br>
+  Security Engineering • Security Analysis • Penetration Testing • Automation
+  <br>
+  Python • Java • Linux
+</p>
+
+<p align="center">
   <strong>B.Tech Computer Science & Engineering · Cybersecurity</strong>
   <br>
   ITER, SOA University · Bhubaneswar, India
