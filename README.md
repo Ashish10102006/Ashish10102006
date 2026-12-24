@@ -1,14 +1,17 @@
-<h1 align="center">Ashish Panda</h1>
-<h3 align="center">Cybersecurity &amp; Networking</h3><p align="center">
-  B.Tech in Computer Science and Engineering · Cybersecurity<br>
-  ITER, SOA University · Bhubaneswar, India
-</p><p align="center">
+<p align="center">
+  <img width="100%" alt="Ashish Panda — Cybersecurity &amp; Networking" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,55:312E81,100:0E7490&amp;height=170&amp;text=Ashish%20Panda&amp;fontColor=FFFFFF&amp;fontSize=47&amp;fontAlignY=39&amp;desc=CYBERSECURITY%20%20%2F%20%20NETWORKING&amp;descSize=16&amp;descAlignY=68&amp;animation=fadeIn" />
+</p><p align="center"><strong>B.Tech in Computer Science and Engineering</strong> · ITER, SOA University · Bhubaneswar, India</p><p align="center">
   <a href="https://www.linkedin.com/in/ashishpanda2028/"><img src="https://img.shields.io/badge/LinkedIn-Ashish%20Panda-0A66C2?style=for-the-badge" alt="Ashish Panda on LinkedIn" /></a>
   <a href="https://github.com/Ashish10102006?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Ashish10102006-181717?style=for-the-badge&amp;logo=github" alt="GitHub repositories" /></a>
+</p><p align="center">
+  <a href="#about-me">About</a> &nbsp; / &nbsp;
+  <a href="#technical-stack">Technical stack</a> &nbsp; / &nbsp;
+  <a href="#areas-of-interest">Areas of interest</a> &nbsp; / &nbsp;
+  <a href="#credentials">Credentials</a>
 </p>About Me
-I’m a computer science student specialising in cybersecurity at ITER, SOA University. My interests span network engineering, security engineering, penetration testing, threat detection and digital forensics.
+I’m Ashish, a computer science student specialising in cybersecurity. I like tracing a connection from the route a packet takes to the rules that allow it through and the evidence it leaves behind.
 
-I work across Kali Linux, Ubuntu and Windows. I configure networks, analyse packet captures, examine file metadata and write Python scripts to automate repetitive checks. I also use Java for data structures and algorithms.
+I work across Kali Linux, Ubuntu and Windows. I configure networks in Cisco Packet Tracer, inspect traffic with Wireshark and Scapy, and use Python to automate checks. My security work also includes setting up OpenVAS and examining file metadata with ExifTool.
 Technical Stack
 Operating Systems & Virtualisation
 <p align="left">
@@ -68,9 +71,9 @@ Operating Systems & Virtualisation
   <img src="https://img.shields.io/badge/ECDSA-8053D6?style=for-the-badge" alt="ECDSA" />
   <img src="https://img.shields.io/badge/HMAC-7C3AED?style=for-the-badge" alt="HMAC" />
 </p>Areas of Interest
-These groups cover the wider technologies I’m interested in across cybersecurity and networking. Expand a field to see its tools and techniques.
-<details>
-<summary><strong>Network infrastructure &amp; automation</strong></summary><p align="left">
+I’m interested in how engineers design networks, how testers assess them and how analysts investigate unexpected behaviour. The tools below reflect those interests.
+Network infrastructure & automation
+<p align="left">
   <img src="https://img.shields.io/badge/GNS3-7C3AED?style=for-the-badge" alt="GNS3" />
   <img src="https://img.shields.io/badge/EVE--NG-005571?style=for-the-badge" alt="EVE-NG" />
   <img src="https://img.shields.io/badge/Cisco%20IOS-6366F1?style=for-the-badge" alt="Cisco IOS" />
@@ -84,8 +87,8 @@ These groups cover the wider technologies I’m interested in across cybersecuri
   <img src="https://img.shields.io/badge/REST%20APIs-1679A7?style=for-the-badge" alt="REST APIs" />
   <img src="https://img.shields.io/badge/SNMP-4F46E5?style=for-the-badge" alt="SNMP" />
   <img src="https://img.shields.io/badge/NETCONF-8053D6?style=for-the-badge" alt="NETCONF" />
-</p></details><details>
-<summary><strong>Firewalls &amp; secure connectivity</strong></summary><p align="left">
+</p>Firewalls & secure connectivity
+<p align="left">
   <img src="https://img.shields.io/badge/FortiGate-7C3AED?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white" alt="FortiGate" />
   <img src="https://img.shields.io/badge/Palo%20Alto%20Networks-005571?style=for-the-badge" alt="Palo Alto Networks" />
   <img src="https://img.shields.io/badge/Cisco%20ASA-6366F1?style=for-the-badge" alt="Cisco ASA" />
@@ -97,8 +100,8 @@ These groups cover the wider technologies I’m interested in across cybersecuri
   <img src="https://img.shields.io/badge/IDS%20%2F%20IPS-6366F1?style=for-the-badge" alt="IDS / IPS" />
   <img src="https://img.shields.io/badge/Zero%20Trust-1679A7?style=for-the-badge" alt="Zero Trust" />
   <img src="https://img.shields.io/badge/Network%20Segmentation-4F46E5?style=for-the-badge" alt="Network Segmentation" />
-</p></details><details>
-<summary><strong>Penetration testing &amp; application security</strong></summary><p align="left">
+</p>Penetration testing & application security
+<p align="left">
   <img src="https://img.shields.io/badge/Nmap-7C3AED?style=for-the-badge" alt="Nmap" />
   <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
   <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit" />
@@ -109,8 +112,8 @@ These groups cover the wider technologies I’m interested in across cybersecuri
   <img src="https://img.shields.io/badge/Web%20Security-005571?style=for-the-badge" alt="Web Security" />
   <img src="https://img.shields.io/badge/API%20Security-6366F1?style=for-the-badge" alt="API Security" />
   <img src="https://img.shields.io/badge/Vulnerability%20Management-1679A7?style=for-the-badge" alt="Vulnerability Management" />
-</p></details><details>
-<summary><strong>Security monitoring &amp; detection engineering</strong></summary><p align="left">
+</p>Security monitoring & detection engineering
+<p align="left">
   <img src="https://img.shields.io/badge/SIEM-7C3AED?style=for-the-badge" alt="SIEM" />
   <img src="https://img.shields.io/badge/Splunk-181717?style=for-the-badge&amp;logo=splunk&amp;logoColor=white" alt="Splunk" />
   <img src="https://img.shields.io/badge/ELK%20Stack-6366F1?style=for-the-badge&amp;logo=elastic&amp;logoColor=white" alt="ELK Stack" />
@@ -123,8 +126,8 @@ These groups cover the wider technologies I’m interested in across cybersecuri
   <img src="https://img.shields.io/badge/Sigma-1679A7?style=for-the-badge" alt="Sigma" />
   <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-4F46E5?style=for-the-badge" alt="MITRE ATT&amp;CK" />
   <img src="https://img.shields.io/badge/Threat%20Hunting-8053D6?style=for-the-badge" alt="Threat Hunting" />
-</p></details><details>
-<summary><strong>Incident response &amp; forensic analysis</strong></summary><p align="left">
+</p>Incident response & forensic analysis
+<p align="left">
   <img src="https://img.shields.io/badge/Autopsy-7C3AED?style=for-the-badge" alt="Autopsy" />
   <img src="https://img.shields.io/badge/Volatility-005571?style=for-the-badge" alt="Volatility" />
   <img src="https://img.shields.io/badge/FTK%20Imager-6366F1?style=for-the-badge" alt="FTK Imager" />
@@ -135,8 +138,8 @@ These groups cover the wider technologies I’m interested in across cybersecuri
   <img src="https://img.shields.io/badge/Memory%20Forensics-005571?style=for-the-badge" alt="Memory Forensics" />
   <img src="https://img.shields.io/badge/Disk%20Forensics-6366F1?style=for-the-badge" alt="Disk Forensics" />
   <img src="https://img.shields.io/badge/Incident%20Response-1679A7?style=for-the-badge" alt="Incident Response" />
-</p></details><details>
-<summary><strong>Identity &amp; infrastructure security</strong></summary><p align="left">
+</p>Identity & infrastructure security
+<p align="left">
   <img src="https://img.shields.io/badge/Active%20Directory-7C3AED?style=for-the-badge" alt="Active Directory" />
   <img src="https://img.shields.io/badge/Microsoft%20Entra%20ID-005571?style=for-the-badge" alt="Microsoft Entra ID" />
   <img src="https://img.shields.io/badge/IAM-6366F1?style=for-the-badge" alt="IAM" />
@@ -148,4 +151,7 @@ These groups cover the wider technologies I’m interested in across cybersecuri
   <img src="https://img.shields.io/badge/Azure-6366F1?style=for-the-badge" alt="Azure" />
   <img src="https://img.shields.io/badge/Linux%20Hardening-1679A7?style=for-the-badge" alt="Linux Hardening" />
   <img src="https://img.shields.io/badge/Windows%20Security-4F46E5?style=for-the-badge" alt="Windows Security" />
-</p></details>Coursework · Introduction to Cybersecurity — Cisco Networking Academy
+</p>Credentials
+- Cisco Networking Academy · Introduction to Cybersecurity
+- IBM SkillsBuild · Get Started with Cybersecurity
+<p align="center"><a href="https://www.linkedin.com/in/ashishpanda2028/">Connect on LinkedIn</a> &nbsp; · &nbsp; <a href="#about-me">Back to About ↑</a></p>
