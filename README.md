@@ -1,562 +1,151 @@
-<p align="center">
-  <img src="./assets/github-banner.png" width="100%" alt="Ashish Panda - Security Analyst">
-</p>
+<h1 align="center">Ashish Panda</h1>
+<h3 align="center">Cybersecurity &amp; Networking</h3><p align="center">
+  B.Tech in Computer Science and Engineering · Cybersecurity<br>
+  ITER, SOA University · Bhubaneswar, India
+</p><p align="center">
+  <a href="https://www.linkedin.com/in/ashishpanda2028/"><img src="https://img.shields.io/badge/LinkedIn-Ashish%20Panda-0A66C2?style=for-the-badge" alt="Ashish Panda on LinkedIn" /></a>
+  <a href="https://github.com/Ashish10102006?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Ashish10102006-181717?style=for-the-badge&amp;logo=github" alt="GitHub repositories" /></a>
+</p>About Me
+I’m a computer science student specialising in cybersecurity at ITER, SOA University. My interests span network engineering, security engineering, penetration testing, threat detection and digital forensics.
 
-<!-- Typing animation/badges / rest of your README below -->
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Aspiring+Security+Analyst;Cybersecurity+%7C+SOC+%7C+Blue+Team;Threat+Detection+%7C+Incident+Response;SIEM+%7C+Network+Security+%7C+Linux;B.Tech+CSE+%7C+Cybersecurity" alt="Typing SVG"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-CSE%20%7C%20Cybersecurity-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Focus-Security%20Analyst-6366F1?style=for-the-badge&logo=shield&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Domain-Cybersecurity-8B5CF6?style=for-the-badge&logo=hackthebox&logoColor=white"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/📍-India-312E81?style=for-the-badge"/>
-  <a href="https://github.com/Ashish10102006">
-    <img src="https://img.shields.io/badge/Portfolio-GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ashishpanda2028">
-    <img src="https://img.shields.io/badge/LinkedIn-Ashish%20Panda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ashish10102006">
-    <img src="https://img.shields.io/badge/GitHub-Ashish10102006-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Ashish10102006&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Ashish10102006?label=FOLLOWERS&style=for-the-badge&color=6366F1&logo=github"/>
-  <img src="https://img.shields.io/github/stars/Ashish10102006?label=STARS&style=for-the-badge&color=8B5CF6&logo=github"/>
-</p>
-
----
-
-# About
-
-I am a **B.Tech Computer Science Engineering student specializing in Cybersecurity**, with a primary career goal of becoming a **Security Analyst**.
-
-My focus is on understanding how modern organizations detect, investigate, respond to, and prevent security threats.
-
-I am building practical skills across the **SOC and Blue Team security lifecycle**, including security monitoring, log analysis, threat detection, incident response, network security, vulnerability assessment, Linux security, and security operations.
-
-### Security Analyst Focus
-
-```text
-Security Monitoring
-        │
-        ▼
-Log Collection & Analysis
-        │
-        ▼
-Threat Detection
-        │
-        ▼
-Alert Investigation
-        │
-        ▼
-Incident Response
-        │
-        ▼
-Threat Hunting
-        │
-        ▼
-Security Improvement
-```
-
-### Core Security Interests
-
-* Security Operations Center (SOC)
-* Security Monitoring
-* SIEM
-* Threat Detection
-* Incident Response
-* Log Analysis
-* Network Security
-* Vulnerability Assessment
-* Threat Intelligence
-* Threat Hunting
-* Linux Security
-* Windows Security
-* Identity & Access Management
-* Security Automation
-* Digital Forensics fundamentals
-
-### Security Mindset
-
-* **Detect** suspicious activity
-* **Investigate** security alerts
-* **Analyze** logs and network activity
-* **Respond** to incidents
-* **Document** findings clearly
-* **Improve** defensive controls
-
-### Open To
-
-* Security Analyst internships
-* SOC Analyst internships
-* Cybersecurity internships
-* Blue Team opportunities
-* Security operations projects
-* Threat detection projects
-* Open-source cybersecurity collaboration
-
----
-
-# Security Stack
-
-### Security & Networking
-
+I work across Kali Linux, Ubuntu and Windows. I configure networks, analyse packet captures, examine file metadata and write Python scripts to automate repetitive checks. I also use Java for data structures and algorithms.
+Technical Stack
+Operating Systems & Virtualisation
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,python,bash,git,github&theme=dark"/>
-  <img src="https://img.shields.io/badge/Networking-7C3AED?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-6366F1?style=for-the-badge&logo=protonvpn&logoColor=white"/>
-</p>
-
-### SOC & Defensive Security
-
+  <img src="https://skillicons.dev/icons?i=kali,ubuntu,linux,windows&amp;theme=dark" alt="Kali Linux, Ubuntu, Linux and Windows" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/VirtualBox-7C3AED?style=for-the-badge&amp;logo=virtualbox&amp;logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/WSL-005571?style=for-the-badge" alt="WSL" />
+  <img src="https://img.shields.io/badge/PowerShell-6366F1?style=for-the-badge" alt="PowerShell" />
+</p>Network Engineering & Security
 <p align="left">
-  <img src="https://img.shields.io/badge/SIEM-7C3AED?style=for-the-badge&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ELK%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Incident%20Response-6366F1?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Threat%20Detection-8B5CF6?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Threat%20Hunting-4F46E5?style=for-the-badge&logoColor=white"/>
-</p>
-
-### Security Tools
-
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1679A7?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-005571?style=for-the-badge" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/IPv4%20%26%20IPv6-6366F1?style=for-the-badge" alt="IPv4 &amp; IPv6" />
+  <img src="https://img.shields.io/badge/VLANs-1679A7?style=for-the-badge" alt="VLANs" />
+  <img src="https://img.shields.io/badge/Routing-4F46E5?style=for-the-badge" alt="Routing" />
+  <img src="https://img.shields.io/badge/Switching-8053D6?style=for-the-badge" alt="Switching" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/Subnetting-7C3AED?style=for-the-badge" alt="Subnetting" />
+  <img src="https://img.shields.io/badge/DNS-005571?style=for-the-badge" alt="DNS" />
+  <img src="https://img.shields.io/badge/DHCP-6366F1?style=for-the-badge" alt="DHCP" />
+  <img src="https://img.shields.io/badge/NAT-1679A7?style=for-the-badge" alt="NAT" />
+  <img src="https://img.shields.io/badge/ACLs-4F46E5?style=for-the-badge" alt="ACLs" />
+  <img src="https://img.shields.io/badge/STP-8053D6?style=for-the-badge" alt="STP" />
+  <img src="https://img.shields.io/badge/ARP-7C3AED?style=for-the-badge" alt="ARP" />
+</p>Traffic Analysis & Packet Capture
 <p align="left">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-7C3AED?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-181717?style=for-the-badge&logo=linux&logoColor=white"/>
-</p>
-
-### Programming & Automation
-
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/TShark-005571?style=for-the-badge" alt="TShark" />
+  <img src="https://img.shields.io/badge/Scapy-6366F1?style=for-the-badge" alt="Scapy" />
+  <img src="https://img.shields.io/badge/Npcap-1679A7?style=for-the-badge" alt="Npcap" />
+  <img src="https://img.shields.io/badge/PCAP-4F46E5?style=for-the-badge" alt="PCAP" />
+  <img src="https://img.shields.io/badge/Pcapy-8053D6?style=for-the-badge" alt="Pcapy" />
+</p>Vulnerability Assessment & Digital Forensics
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,bash,java&theme=dark"/>
-</p>
-
----
-
-# Security Analyst Expertise
-
-| Domain                   | Proficiency  | Details                                                               |
-| ------------------------ | ------------ | --------------------------------------------------------------------- |
-| Networking               | `████████░░` | TCP/IP, OSI model, DNS, HTTP/S, routing and network fundamentals      |
-| Linux                    | `███████░░░` | Linux commands, permissions, processes and security fundamentals      |
-| Security Fundamentals    | `███████░░░` | CIA triad, authentication, authorization and common attack techniques |
-| SOC Operations           | `██████░░░░` | Security monitoring, alert triage and investigation workflows         |
-| SIEM                     | `██████░░░░` | Log ingestion, searching, correlation and security event analysis     |
-| Log Analysis             | `██████░░░░` | Authentication, network and system log investigation                  |
-| Threat Detection         | `██████░░░░` | Identifying suspicious activity and security indicators               |
-| Incident Response        | `█████░░░░░` | Incident lifecycle, triage, containment and documentation             |
-| Threat Intelligence      | `█████░░░░░` | IOC analysis, threat context and intelligence fundamentals            |
-| Threat Hunting           | `█████░░░░░` | Hypothesis-driven investigation of suspicious activity                |
-| Vulnerability Assessment | `█████░░░░░` | Vulnerability identification, prioritization and remediation concepts |
-| Network Security         | `██████░░░░` | Firewalls, IDS/IPS, traffic analysis and network defense              |
-| Windows Security         | `█████░░░░░` | Windows security fundamentals and event analysis                      |
-| Python Automation        | `██████░░░░` | Security scripting, log processing and automation                     |
-| Digital Forensics        | `████░░░░░░` | Foundational forensic investigation concepts                          |
-
----
-
-# Featured Security Projects
-
+  <img src="https://img.shields.io/badge/OpenVAS-16775B?style=for-the-badge" alt="OpenVAS" />
+  <img src="https://img.shields.io/badge/Greenbone%20GVM-005571?style=for-the-badge" alt="Greenbone GVM" />
+  <img src="https://img.shields.io/badge/ExifTool-6366F1?style=for-the-badge" alt="ExifTool" />
+  <img src="https://img.shields.io/badge/EXIF%20%26%20GPS-1679A7?style=for-the-badge" alt="EXIF &amp; GPS" />
+  <img src="https://img.shields.io/badge/File%20Metadata-4F46E5?style=for-the-badge" alt="File Metadata" />
+</p>Programming & Automation
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,bash,git,github,vscode,eclipse&amp;theme=dark" alt="Python, Java, Bash, Git, GitHub, VS Code and Eclipse" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Requests-005571?style=for-the-badge" alt="Requests" />
+  <img src="https://img.shields.io/badge/Python%20Sockets-6366F1?style=for-the-badge" alt="Python Sockets" />
+  <img src="https://img.shields.io/badge/JSON-1679A7?style=for-the-badge" alt="JSON" />
+  <img src="https://img.shields.io/badge/SymPy-4F46E5?style=for-the-badge" alt="SymPy" />
+  <img src="https://img.shields.io/badge/Python%20Cryptography-8053D6?style=for-the-badge" alt="Python Cryptography" />
+</p>Applied Cryptography & Protocols
+<p align="left">
+  <img src="https://img.shields.io/badge/TLS-7C3AED?style=for-the-badge" alt="TLS" />
+  <img src="https://img.shields.io/badge/X.509-005571?style=for-the-badge" alt="X.509" />
+  <img src="https://img.shields.io/badge/AES--GCM-6366F1?style=for-the-badge" alt="AES-GCM" />
+  <img src="https://img.shields.io/badge/RSA-1679A7?style=for-the-badge" alt="RSA" />
+  <img src="https://img.shields.io/badge/ECDH-4F46E5?style=for-the-badge" alt="ECDH" />
+  <img src="https://img.shields.io/badge/ECDSA-8053D6?style=for-the-badge" alt="ECDSA" />
+  <img src="https://img.shields.io/badge/HMAC-7C3AED?style=for-the-badge" alt="HMAC" />
+</p>Areas of Interest
+These groups cover the wider technologies I’m interested in across cybersecurity and networking. Expand a field to see its tools and techniques.
 <details>
-<summary><b>🛡️ SOC Log Analysis & Threat Detection Lab</b></summary>
-
-<br>
-
-A hands-on security operations project focused on analyzing system and security logs to identify suspicious behavior and investigate potential security incidents.
-
-| Category        | Details                                          |
-| --------------- | ------------------------------------------------ |
-| **Stack**       | Linux, Python, SIEM, Log Analysis                |
-| **Scale**       | Security event and log analysis                  |
-| **Performance** | Structured alert investigation workflow          |
-| **Security**    | Threat detection and incident investigation      |
-| **Impact**      | Demonstrates practical SOC analyst capabilities  |
-| **Repository**  | [View GitHub](https://github.com/Ashish10102006) |
-
-### Investigation Workflow
-
-```text
-Security Logs
-      │
-      ▼
-Log Collection
-      │
-      ▼
-Normalization
-      │
-      ▼
-SIEM Search
-      │
-      ▼
-Suspicious Events
-      │
-      ▼
-Alert Investigation
-      │
-      ▼
-IOC Analysis
-      │
-      ▼
-Incident Report
-```
-
-### Skills Demonstrated
-
-* Log analysis
-* Authentication event investigation
-* Suspicious IP identification
-* IOC analysis
-* Alert triage
-* Incident documentation
-* Security monitoring
-
-</details>
-
-<details>
-<summary><b>🔎 Network Traffic Analysis Lab</b></summary>
-
-<br>
-
-A network security laboratory project focused on analyzing network traffic and identifying suspicious communication patterns using packet analysis techniques.
-
-| Category        | Details                                          |
-| --------------- | ------------------------------------------------ |
-| **Stack**       | Wireshark, TCP/IP, DNS, HTTP/S, Network Security |
-| **Scale**       | Packet-level traffic investigation               |
-| **Performance** | Protocol and traffic analysis                    |
-| **Security**    | Detection of suspicious network behavior         |
-| **Impact**      | Demonstrates network security analysis skills    |
-| **Repository**  | [View GitHub](https://github.com/Ashish10102006) |
-
-### Investigation Areas
-
-* TCP/IP traffic
-* DNS requests
-* HTTP/S communication
-* Suspicious connections
-* Port analysis
-* Packet inspection
-* Network indicators
-* Traffic anomalies
-
-</details>
-
-<details>
-<summary><b>🚨 Incident Response Investigation Lab</b></summary>
-
-<br>
-
-A defensive cybersecurity project designed to simulate the investigation and response process for a security incident.
-
-| Category        | Details                                          |
-| --------------- | ------------------------------------------------ |
-| **Stack**       | Linux, Python, Logs, SIEM, Incident Response     |
-| **Scale**       | End-to-end incident investigation                |
-| **Performance** | Structured triage and investigation process      |
-| **Security**    | Detection, containment and response              |
-| **Impact**      | Demonstrates incident response methodology       |
-| **Repository**  | [View GitHub](https://github.com/Ashish10102006) |
-
-### Response Lifecycle
-
-```text
-Detection
-   │
-   ▼
-Triage
-   │
-   ▼
-Investigation
-   │
-   ▼
-Containment
-   │
-   ▼
-Eradication
-   │
-   ▼
-Recovery
-   │
-   ▼
-Lessons Learned
-```
-
-</details>
-
-<details>
-<summary><b>🔐 Vulnerability Assessment Lab</b></summary>
-
-<br>
-
-A cybersecurity laboratory project focused on understanding vulnerability discovery, risk assessment and remediation.
-
-| Category        | Details                                              |
-| --------------- | ---------------------------------------------------- |
-| **Stack**       | Nmap, Linux, Network Security                        |
-| **Scale**       | Host and service assessment                          |
-| **Performance** | Structured vulnerability analysis                    |
-| **Security**    | Defensive vulnerability identification               |
-| **Impact**      | Builds practical vulnerability assessment experience |
-| **Repository**  | [View GitHub](https://github.com/Ashish10102006)     |
-
-### Assessment Areas
-
-* Host discovery
-* Port scanning
-* Service enumeration
-* Vulnerability identification
-* Risk prioritization
-* Security recommendations
-* Remediation planning
-
-</details>
-
----
-
-# Security Analyst Career Areas
-
-| Role                            | Primary Focus                                             |
-| ------------------------------- | --------------------------------------------------------- |
-| **SOC Analyst**                 | Security monitoring, alert triage and incident escalation |
-| **Security Analyst**            | Threat detection, investigation and security monitoring   |
-| **Cybersecurity Analyst**       | Enterprise security monitoring and analysis               |
-| **Incident Response Analyst**   | Investigation, containment and recovery                   |
-| **Threat Intelligence Analyst** | Threat actors, IOCs and intelligence analysis             |
-| **Threat Hunting Analyst**      | Proactive discovery of suspicious activity                |
-| **Vulnerability Analyst**       | Vulnerability discovery, assessment and remediation       |
-| **Network Security Analyst**    | Network monitoring, traffic analysis and defense          |
-| **Security Operations Analyst** | Security tools, monitoring and operational defense        |
-| **Blue Team Analyst**           | Defensive security and attack detection                   |
-| **Detection Engineer**          | Security detections, rules and monitoring logic           |
-| **Digital Forensics Analyst**   | Evidence collection and forensic investigation            |
-
-**Primary Target:** `Security Analyst`
-
-**Strong Entry Paths:** `SOC Analyst` → `Security Analyst` → `Incident Response / Threat Hunting / Detection Engineering`
-
----
-
-# Experience
-
-### Cybersecurity & Security Operations Learner · Independent Labs
-
-`Current`
-
-Focused on developing practical defensive cybersecurity skills and preparing for entry-level Security Analyst and SOC opportunities.
-
-* Studying network security and TCP/IP fundamentals
-* Practicing Linux security and command-line investigation
-* Learning security monitoring and SOC workflows
-* Analyzing security and system logs
-* Learning SIEM concepts and security event correlation
-* Practicing threat detection and alert investigation
-* Developing incident response fundamentals
-* Exploring threat intelligence and IOC analysis
-* Practicing vulnerability assessment
-* Building cybersecurity labs and documenting findings
-* Using Python for security automation and data processing
-
-**Skills:** `Cybersecurity` `SOC` `SIEM` `Networking` `Linux` `Python` `Wireshark` `Nmap` `Log Analysis` `Threat Detection` `Incident Response`
-
----
-
-# Achievements
-
-<p align="center">
-
-| Recognition                                | Details                                                                                     |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------- |
-| 🎓 **B.Tech Computer Science Engineering** | Computer Science Engineering with Cybersecurity specialization                              |
-| 🔐 **Cybersecurity Certification**         | Completed Cisco Introduction to Cybersecurity                                               |
-| 🧩 **200+ Coding Problems**                | Solved 200+ algorithmic problems using Java                                                 |
-| 🌐 **Networking Foundation**               | Developed practical understanding of computer networking and security fundamentals          |
-| 🛡️ **Security Focus**                     | Building toward a career as a Security Analyst through hands-on defensive security learning |
-
-</p>
-
----
-
-# Certifications
-
-### Cisco
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-</p>
-
-### Cybersecurity
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Cybersecurity-Security%20Operations-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blue%20Team-Defensive%20Security-6366F1?style=for-the-badge&logoColor=white"/>
-</p>
-
----
-
-# Coding Profiles
-
-<p align="center">
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-200%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-  <a href="https://www.geeksforgeeks.org/">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-Coding-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-  </a>
-  <a href="https://www.hackerrank.com/">
-    <img src="https://img.shields.io/badge/HackerRank-Coding-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
-  </a>
-  <a href="https://www.codechef.com/">
-    <img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-</p>
-
----
-
-# GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ashish10102006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&rank_icon=github"/>
-  <img height="180" src="https://streak-stats.demolab.com?user=Ashish10102006&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=C4B5FD"/>
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashish10102006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&langs_count=8"/>
-</p>
-
----
-
-# GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ashish10102006&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7"/>
-</p>
-
----
-
-# Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashish10102006&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true" width="100%"/>
-</p>
-
----
-
-# Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ashish10102006/Ashish10102006/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-</p>
-
----
-
-# Current Focus
-
-```yaml
-profile:
-  name: "Ashish Panda"
-  role: "Aspiring Security Analyst"
-  education: "B.Tech CSE | Cybersecurity"
-
-Primary_Goal:
-  - "Security Analyst"
-
-Target_Roles:
-  - "Security Analyst"
-  - "SOC Analyst"
-  - "Cybersecurity Analyst"
-  - "Security Operations Analyst"
-  - "Incident Response Analyst"
-  - "Threat Intelligence Analyst"
-  - "Threat Hunting Analyst"
-  - "Vulnerability Analyst"
-  - "Network Security Analyst"
-  - "Blue Team Analyst"
-
-Learning:
-  - "Cybersecurity Fundamentals"
-  - "Computer Networking"
-  - "TCP/IP"
-  - "Linux Security"
-  - "Windows Security"
-  - "SIEM"
-  - "Log Analysis"
-  - "Security Monitoring"
-  - "Threat Detection"
-  - "Incident Response"
-  - "Threat Intelligence"
-  - "Threat Hunting"
-  - "Vulnerability Assessment"
-  - "Network Security"
-  - "Digital Forensics"
-  - "Security Automation"
-
-Building:
-  - "SOC monitoring labs"
-  - "Security log analysis projects"
-  - "Threat detection labs"
-  - "Network traffic analysis"
-  - "Incident response investigations"
-  - "Vulnerability assessment labs"
-  - "Security automation scripts"
-
-Exploring:
-  - "SIEM platforms"
-  - "Detection engineering"
-  - "MITRE ATT&CK"
-  - "Security Operations"
-  - "Threat hunting"
-  - "Digital forensics"
-  - "Cloud security fundamentals"
-
-Open_To:
-  - "Security Analyst internships"
-  - "SOC Analyst internships"
-  - "Cybersecurity internships"
-  - "Blue Team opportunities"
-  - "Security projects"
-  - "Open-source cybersecurity collaboration"
-```
-
----
-
-# Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ashishpanda2028">
-    <img src="https://img.shields.io/badge/LinkedIn-Ashish%20Panda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Ashish10102006">
-    <img src="https://img.shields.io/badge/GitHub-Ashish10102006-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <b>Open to Security Analyst, SOC, Blue Team and Cybersecurity opportunities.</b>
-</p>
-
----
-
-<p align="center">
-  <i>"Security is not just about preventing attacks — it is about detecting, understanding, and responding to them."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,27&height=120&section=footer&animation=fadeIn" width="100%"/>
-</p>
+<summary><strong>Network infrastructure &amp; automation</strong></summary><p align="left">
+  <img src="https://img.shields.io/badge/GNS3-7C3AED?style=for-the-badge" alt="GNS3" />
+  <img src="https://img.shields.io/badge/EVE--NG-005571?style=for-the-badge" alt="EVE-NG" />
+  <img src="https://img.shields.io/badge/Cisco%20IOS-6366F1?style=for-the-badge" alt="Cisco IOS" />
+  <img src="https://img.shields.io/badge/OSPF-1679A7?style=for-the-badge" alt="OSPF" />
+  <img src="https://img.shields.io/badge/BGP-4F46E5?style=for-the-badge" alt="BGP" />
+  <img src="https://img.shields.io/badge/NetBox-8053D6?style=for-the-badge" alt="NetBox" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/Ansible-7C3AED?style=for-the-badge&amp;logo=ansible&amp;logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Netmiko-005571?style=for-the-badge" alt="Netmiko" />
+  <img src="https://img.shields.io/badge/Paramiko-6366F1?style=for-the-badge" alt="Paramiko" />
+  <img src="https://img.shields.io/badge/REST%20APIs-1679A7?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/SNMP-4F46E5?style=for-the-badge" alt="SNMP" />
+  <img src="https://img.shields.io/badge/NETCONF-8053D6?style=for-the-badge" alt="NETCONF" />
+</p></details><details>
+<summary><strong>Firewalls &amp; secure connectivity</strong></summary><p align="left">
+  <img src="https://img.shields.io/badge/FortiGate-7C3AED?style=for-the-badge&amp;logo=fortinet&amp;logoColor=white" alt="FortiGate" />
+  <img src="https://img.shields.io/badge/Palo%20Alto%20Networks-005571?style=for-the-badge" alt="Palo Alto Networks" />
+  <img src="https://img.shields.io/badge/Cisco%20ASA-6366F1?style=for-the-badge" alt="Cisco ASA" />
+  <img src="https://img.shields.io/badge/pfSense-1679A7?style=for-the-badge" alt="pfSense" />
+  <img src="https://img.shields.io/badge/VPNs-4F46E5?style=for-the-badge" alt="VPNs" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/IPsec-7C3AED?style=for-the-badge" alt="IPsec" />
+  <img src="https://img.shields.io/badge/WireGuard-005571?style=for-the-badge&amp;logo=wireguard&amp;logoColor=white" alt="WireGuard" />
+  <img src="https://img.shields.io/badge/IDS%20%2F%20IPS-6366F1?style=for-the-badge" alt="IDS / IPS" />
+  <img src="https://img.shields.io/badge/Zero%20Trust-1679A7?style=for-the-badge" alt="Zero Trust" />
+  <img src="https://img.shields.io/badge/Network%20Segmentation-4F46E5?style=for-the-badge" alt="Network Segmentation" />
+</p></details><details>
+<summary><strong>Penetration testing &amp; application security</strong></summary><p align="left">
+  <img src="https://img.shields.io/badge/Nmap-7C3AED?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-1679A7?style=for-the-badge" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/Nessus-4F46E5?style=for-the-badge" alt="Nessus" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/OWASP%20Top%2010-7C3AED?style=for-the-badge" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/Web%20Security-005571?style=for-the-badge" alt="Web Security" />
+  <img src="https://img.shields.io/badge/API%20Security-6366F1?style=for-the-badge" alt="API Security" />
+  <img src="https://img.shields.io/badge/Vulnerability%20Management-1679A7?style=for-the-badge" alt="Vulnerability Management" />
+</p></details><details>
+<summary><strong>Security monitoring &amp; detection engineering</strong></summary><p align="left">
+  <img src="https://img.shields.io/badge/SIEM-7C3AED?style=for-the-badge" alt="SIEM" />
+  <img src="https://img.shields.io/badge/Splunk-181717?style=for-the-badge&amp;logo=splunk&amp;logoColor=white" alt="Splunk" />
+  <img src="https://img.shields.io/badge/ELK%20Stack-6366F1?style=for-the-badge&amp;logo=elastic&amp;logoColor=white" alt="ELK Stack" />
+  <img src="https://img.shields.io/badge/Wazuh-1679A7?style=for-the-badge" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Microsoft%20Sentinel-4F46E5?style=for-the-badge" alt="Microsoft Sentinel" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/Suricata-7C3AED?style=for-the-badge" alt="Suricata" />
+  <img src="https://img.shields.io/badge/Zeek-005571?style=for-the-badge" alt="Zeek" />
+  <img src="https://img.shields.io/badge/Snort-6366F1?style=for-the-badge" alt="Snort" />
+  <img src="https://img.shields.io/badge/Sigma-1679A7?style=for-the-badge" alt="Sigma" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-4F46E5?style=for-the-badge" alt="MITRE ATT&amp;CK" />
+  <img src="https://img.shields.io/badge/Threat%20Hunting-8053D6?style=for-the-badge" alt="Threat Hunting" />
+</p></details><details>
+<summary><strong>Incident response &amp; forensic analysis</strong></summary><p align="left">
+  <img src="https://img.shields.io/badge/Autopsy-7C3AED?style=for-the-badge" alt="Autopsy" />
+  <img src="https://img.shields.io/badge/Volatility-005571?style=for-the-badge" alt="Volatility" />
+  <img src="https://img.shields.io/badge/FTK%20Imager-6366F1?style=for-the-badge" alt="FTK Imager" />
+  <img src="https://img.shields.io/badge/Sysinternals-1679A7?style=for-the-badge" alt="Sysinternals" />
+  <img src="https://img.shields.io/badge/YARA-4F46E5?style=for-the-badge" alt="YARA" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/Log%20Analysis-7C3AED?style=for-the-badge" alt="Log Analysis" />
+  <img src="https://img.shields.io/badge/Memory%20Forensics-005571?style=for-the-badge" alt="Memory Forensics" />
+  <img src="https://img.shields.io/badge/Disk%20Forensics-6366F1?style=for-the-badge" alt="Disk Forensics" />
+  <img src="https://img.shields.io/badge/Incident%20Response-1679A7?style=for-the-badge" alt="Incident Response" />
+</p></details><details>
+<summary><strong>Identity &amp; infrastructure security</strong></summary><p align="left">
+  <img src="https://img.shields.io/badge/Active%20Directory-7C3AED?style=for-the-badge" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/Microsoft%20Entra%20ID-005571?style=for-the-badge" alt="Microsoft Entra ID" />
+  <img src="https://img.shields.io/badge/IAM-6366F1?style=for-the-badge" alt="IAM" />
+  <img src="https://img.shields.io/badge/RBAC-1679A7?style=for-the-badge" alt="RBAC" />
+  <img src="https://img.shields.io/badge/MFA-4F46E5?style=for-the-badge" alt="MFA" />
+</p><p align="left">
+  <img src="https://img.shields.io/badge/Docker-7C3AED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-005571?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-6366F1?style=for-the-badge" alt="Azure" />
+  <img src="https://img.shields.io/badge/Linux%20Hardening-1679A7?style=for-the-badge" alt="Linux Hardening" />
+  <img src="https://img.shields.io/badge/Windows%20Security-4F46E5?style=for-the-badge" alt="Windows Security" />
+</p></details>Coursework · Introduction to Cybersecurity — Cisco Networking Academy
