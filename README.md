@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Cybersecurity & Networking</strong>
-  <br>
-  Security Engineering • Security Analysis • Penetration Testing • Automation
+  <strong>Security Engineering • Security Analysis • Penetration Testing • Automation</strong>
   <br>
   Python • Java • Linux
 </p>
